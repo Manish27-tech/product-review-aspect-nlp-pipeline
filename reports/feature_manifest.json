@@ -1,0 +1,20 @@
+{
+  "text": {
+    "column": "text",
+    "word_tfidf": "1-2 grams, sublinear, max 6000"
+  },
+  "stats": {
+    "features": [
+      "word_count",
+      "sentence_count",
+      "shipping_count",
+      "pricing_count",
+      "quality_count",
+      "service_count",
+      "return_count"
+    ],
+    "impute": "median",
+    "scale": "standard"
+  },
+  "feature_count": 8
+}
