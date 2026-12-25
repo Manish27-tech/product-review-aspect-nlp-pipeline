@@ -1,0 +1,17 @@
+[
+  {
+    "group": "aspect_terms",
+    "importance": 0.4166,
+    "share": 0.8421
+  },
+  {
+    "group": "content",
+    "importance": 0.0647,
+    "share": 0.1308
+  },
+  {
+    "group": "length",
+    "importance": 0.0134,
+    "share": 0.0271
+  }
+]
