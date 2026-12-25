@@ -1,0 +1,58 @@
+{
+  "train_rows": 2400,
+  "test_rows": 600,
+  "aspect_count": 5,
+  "aspects": [
+    {
+      "code": "shipping",
+      "name": "Shipping",
+      "train_rows": 481,
+      "test_rows": 121,
+      "share_train": 0.2004
+    },
+    {
+      "code": "pricing",
+      "name": "Pricing",
+      "train_rows": 481,
+      "test_rows": 123,
+      "share_train": 0.2004
+    },
+    {
+      "code": "quality",
+      "name": "Quality",
+      "train_rows": 478,
+      "test_rows": 121,
+      "share_train": 0.1992
+    },
+    {
+      "code": "service",
+      "name": "Customer Service",
+      "train_rows": 479,
+      "test_rows": 116,
+      "share_train": 0.1996
+    },
+    {
+      "code": "returns",
+      "name": "Returns",
+      "train_rows": 481,
+      "test_rows": 119,
+      "share_train": 0.2004
+    }
+  ],
+  "stat_features": [
+    "word_count",
+    "sentence_count",
+    "shipping_count",
+    "pricing_count",
+    "quality_count",
+    "service_count",
+    "return_count"
+  ],
+  "mean_word_count_train": 50.1,
+  "mean_sentence_count_train": 3.8,
+  "shipping_rate_train": 0.2,
+  "pricing_rate_train": 0.2,
+  "quality_rate_train": 0.3204,
+  "service_rate_train": 0.2604,
+  "return_rate_train": 0.2
+}
