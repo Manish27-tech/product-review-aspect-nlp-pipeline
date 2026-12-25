@@ -1,0 +1,315 @@
+{
+  "project": "product-review-aspect-nlp-pipeline",
+  "task": "five-aspect synthetic review classification",
+  "aspects": {
+    "shipping": "Shipping",
+    "pricing": "Pricing",
+    "quality": "Quality",
+    "service": "Customer Service",
+    "returns": "Returns"
+  },
+  "best_model": "logistic_regression",
+  "trained_at": "2026-12-25T15:35:24.814398+00:00",
+  "cv_folds": 3,
+  "random_state": 42,
+  "dataset": {
+    "train_rows": 2400,
+    "test_rows": 600,
+    "aspect_count": 5,
+    "aspects": [
+      {
+        "code": "shipping",
+        "name": "Shipping",
+        "train_rows": 481,
+        "test_rows": 121,
+        "share_train": 0.2004
+      },
+      {
+        "code": "pricing",
+        "name": "Pricing",
+        "train_rows": 481,
+        "test_rows": 123,
+        "share_train": 0.2004
+      },
+      {
+        "code": "quality",
+        "name": "Quality",
+        "train_rows": 478,
+        "test_rows": 121,
+        "share_train": 0.1992
+      },
+      {
+        "code": "service",
+        "name": "Customer Service",
+        "train_rows": 479,
+        "test_rows": 116,
+        "share_train": 0.1996
+      },
+      {
+        "code": "returns",
+        "name": "Returns",
+        "train_rows": 481,
+        "test_rows": 119,
+        "share_train": 0.2004
+      }
+    ],
+    "stat_features": [
+      "word_count",
+      "sentence_count",
+      "shipping_count",
+      "pricing_count",
+      "quality_count",
+      "service_count",
+      "return_count"
+    ],
+    "mean_word_count_train": 50.1,
+    "mean_sentence_count_train": 3.8,
+    "shipping_rate_train": 0.2,
+    "pricing_rate_train": 0.2,
+    "quality_rate_train": 0.3204,
+    "service_rate_train": 0.2604,
+    "return_rate_train": 0.2
+  },
+  "features": {
+    "text": {
+      "column": "text",
+      "word_tfidf": "1-2 grams, sublinear, max 6000"
+    },
+    "stats": {
+      "features": [
+        "word_count",
+        "sentence_count",
+        "shipping_count",
+        "pricing_count",
+        "quality_count",
+        "service_count",
+        "return_count"
+      ],
+      "impute": "median",
+      "scale": "standard"
+    },
+    "feature_count": 8
+  },
+  "cv_scores": {
+    "logistic_regression": {
+      "accuracy": 0.9679,
+      "balanced_accuracy": 0.9679,
+      "macro_f1": 0.9679,
+      "weighted_f1": 0.9679,
+      "roc_auc": 0.9785,
+      "log_loss": 0.2268,
+      "macro_f1_std": 0.0052,
+      "fit_seconds": 1.2
+    },
+    "linear_svm": {
+      "accuracy": 0.9679,
+      "balanced_accuracy": 0.9679,
+      "macro_f1": 0.9679,
+      "weighted_f1": 0.9679,
+      "roc_auc": 0.9788,
+      "log_loss": 0.1993,
+      "macro_f1_std": 0.0052,
+      "fit_seconds": 1.449
+    },
+    "sgd_log_loss": {
+      "accuracy": 0.9617,
+      "balanced_accuracy": 0.9617,
+      "macro_f1": 0.9616,
+      "weighted_f1": 0.9616,
+      "roc_auc": 0.9779,
+      "log_loss": 0.5879,
+      "macro_f1_std": 0.0072,
+      "fit_seconds": 1.021
+    },
+    "multinomial_nb": {
+      "accuracy": 0.9679,
+      "balanced_accuracy": 0.9679,
+      "macro_f1": 0.9679,
+      "weighted_f1": 0.9679,
+      "roc_auc": 0.9786,
+      "log_loss": 0.8124,
+      "macro_f1_std": 0.0052,
+      "fit_seconds": 0.694
+    }
+  },
+  "metrics": {
+    "accuracy": 0.9717,
+    "balanced_accuracy": 0.9717,
+    "macro_f1": 0.9716,
+    "weighted_f1": 0.9717,
+    "roc_auc": 0.9818,
+    "log_loss": 0.1925,
+    "confusion_matrix": [
+      [
+        117,
+        0,
+        1,
+        2,
+        1
+      ],
+      [
+        1,
+        119,
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        0,
+        118,
+        3,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        113,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        116
+      ]
+    ],
+    "labels": [
+      "shipping",
+      "pricing",
+      "quality",
+      "service",
+      "returns"
+    ],
+    "per_class": [
+      {
+        "code": "shipping",
+        "name": "Shipping",
+        "precision": 0.975,
+        "recall": 0.9669,
+        "f1": 0.971,
+        "support": 121
+      },
+      {
+        "code": "pricing",
+        "name": "Pricing",
+        "precision": 0.9917,
+        "recall": 0.9675,
+        "f1": 0.9794,
+        "support": 123
+      },
+      {
+        "code": "quality",
+        "name": "Quality",
+        "precision": 0.9833,
+        "recall": 0.9752,
+        "f1": 0.9793,
+        "support": 121
+      },
+      {
+        "code": "service",
+        "name": "Customer Service",
+        "precision": 0.9417,
+        "recall": 0.9741,
+        "f1": 0.9576,
+        "support": 116
+      },
+      {
+        "code": "returns",
+        "name": "Returns",
+        "precision": 0.9667,
+        "recall": 0.9748,
+        "f1": 0.9707,
+        "support": 119
+      }
+    ],
+    "top_confusions": [
+      {
+        "observed": "quality",
+        "predicted": "service",
+        "count": 3
+      },
+      {
+        "observed": "shipping",
+        "predicted": "service",
+        "count": 2
+      },
+      {
+        "observed": "pricing",
+        "predicted": "returns",
+        "count": 2
+      },
+      {
+        "observed": "shipping",
+        "predicted": "quality",
+        "count": 1
+      },
+      {
+        "observed": "shipping",
+        "predicted": "returns",
+        "count": 1
+      }
+    ]
+  },
+  "group_importance": [
+    {
+      "group": "aspect_terms",
+      "importance": 0.4166,
+      "share": 0.8421
+    },
+    {
+      "group": "content",
+      "importance": 0.0647,
+      "share": 0.1308
+    },
+    {
+      "group": "length",
+      "importance": 0.0134,
+      "share": 0.0271
+    }
+  ],
+  "feature_importance": [
+    {
+      "feature": "service_count",
+      "group": "aspect_terms",
+      "importance": 0.2415
+    },
+    {
+      "feature": "pricing_count",
+      "group": "aspect_terms",
+      "importance": 0.1096
+    },
+    {
+      "feature": "text",
+      "group": "content",
+      "importance": 0.0647
+    },
+    {
+      "feature": "quality_count",
+      "group": "aspect_terms",
+      "importance": 0.0326
+    },
+    {
+      "feature": "shipping_count",
+      "group": "aspect_terms",
+      "importance": 0.0262
+    },
+    {
+      "feature": "word_count",
+      "group": "length",
+      "importance": 0.0097
+    },
+    {
+      "feature": "return_count",
+      "group": "aspect_terms",
+      "importance": 0.0067
+    },
+    {
+      "feature": "sentence_count",
+      "group": "length",
+      "importance": 0.0037
+    }
+  ]
+}
