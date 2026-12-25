@@ -1,0 +1,121 @@
+{
+  "accuracy": 0.9717,
+  "balanced_accuracy": 0.9717,
+  "macro_f1": 0.9716,
+  "weighted_f1": 0.9717,
+  "roc_auc": 0.9818,
+  "log_loss": 0.1925,
+  "confusion_matrix": [
+    [
+      117,
+      0,
+      1,
+      2,
+      1
+    ],
+    [
+      1,
+      119,
+      0,
+      1,
+      2
+    ],
+    [
+      0,
+      0,
+      118,
+      3,
+      0
+    ],
+    [
+      1,
+      0,
+      1,
+      113,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      1,
+      116
+    ]
+  ],
+  "labels": [
+    "shipping",
+    "pricing",
+    "quality",
+    "service",
+    "returns"
+  ],
+  "per_class": [
+    {
+      "code": "shipping",
+      "name": "Shipping",
+      "precision": 0.975,
+      "recall": 0.9669,
+      "f1": 0.971,
+      "support": 121
+    },
+    {
+      "code": "pricing",
+      "name": "Pricing",
+      "precision": 0.9917,
+      "recall": 0.9675,
+      "f1": 0.9794,
+      "support": 123
+    },
+    {
+      "code": "quality",
+      "name": "Quality",
+      "precision": 0.9833,
+      "recall": 0.9752,
+      "f1": 0.9793,
+      "support": 121
+    },
+    {
+      "code": "service",
+      "name": "Customer Service",
+      "precision": 0.9417,
+      "recall": 0.9741,
+      "f1": 0.9576,
+      "support": 116
+    },
+    {
+      "code": "returns",
+      "name": "Returns",
+      "precision": 0.9667,
+      "recall": 0.9748,
+      "f1": 0.9707,
+      "support": 119
+    }
+  ],
+  "top_confusions": [
+    {
+      "observed": "quality",
+      "predicted": "service",
+      "count": 3
+    },
+    {
+      "observed": "shipping",
+      "predicted": "service",
+      "count": 2
+    },
+    {
+      "observed": "pricing",
+      "predicted": "returns",
+      "count": 2
+    },
+    {
+      "observed": "shipping",
+      "predicted": "quality",
+      "count": 1
+    },
+    {
+      "observed": "shipping",
+      "predicted": "returns",
+      "count": 1
+    }
+  ]
+}
