@@ -1,0 +1,42 @@
+[
+  {
+    "feature": "service_count",
+    "group": "aspect_terms",
+    "importance": 0.2415
+  },
+  {
+    "feature": "pricing_count",
+    "group": "aspect_terms",
+    "importance": 0.1096
+  },
+  {
+    "feature": "text",
+    "group": "content",
+    "importance": 0.0647
+  },
+  {
+    "feature": "quality_count",
+    "group": "aspect_terms",
+    "importance": 0.0326
+  },
+  {
+    "feature": "shipping_count",
+    "group": "aspect_terms",
+    "importance": 0.0262
+  },
+  {
+    "feature": "word_count",
+    "group": "length",
+    "importance": 0.0097
+  },
+  {
+    "feature": "return_count",
+    "group": "aspect_terms",
+    "importance": 0.0067
+  },
+  {
+    "feature": "sentence_count",
+    "group": "length",
+    "importance": 0.0037
+  }
+]

@@ -1,0 +1,9 @@
+feature,group,importance
+service_count,aspect_terms,0.2415
+pricing_count,aspect_terms,0.1096
+text,content,0.0647
+quality_count,aspect_terms,0.0326
+shipping_count,aspect_terms,0.0262
+word_count,length,0.0097
+return_count,aspect_terms,0.0067
+sentence_count,length,0.0037
