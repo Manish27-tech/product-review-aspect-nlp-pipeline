@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Review / Lens</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <div class="grid-overlay"></div>
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">RL</span> REVIEW <b>/</b> LENS</div>
+      <div class="top-meta">
+        <span class="pill">five-aspect review classification</span>
+        <span id="model-name" class="muted">loading&hellip;</span>
+      </div>
+    </header>
+
+    <main class="shell">
+      <section class="intro">
+        <p class="eyebrow">word TF-IDF &middot; shipping &middot; pricing &middot; quality &middot; service &middot; returns &middot; review length</p>
+        <h1>Read the review.<br /><em>Find the friction.</em></h1>
+        <p class="lede">
+          Paste a short product review. Review / Lens blends vocabulary with shipping, pricing,
+          quality, customer-service and returns signals, ranks five aspects, and shows which
+          words and markers shaped the decision.
+        </p>
+        <div id="metrics" class="metrics"></div>
+        <div class="legend">
+          <span><i class="dot content"></i>review content</span>
+          <span><i class="dot profile"></i>length and aspect-term signals</span>
+          <span><i class="dot confidence"></i>confidence band</span>
+        </div>
+      </section>
+
+      <section class="panel compose">
+        <div class="panel-head">
+          <h2>Review</h2>
+          <span class="status"><i></i> ready</span>
+        </div>
+        <label class="sr-only" for="text">Review to classify</label>
+        <textarea id="text" maxlength="12000" placeholder="Paste a product review about shipping, pricing, quality, service or returns&hellip;"></textarea>
+        <div class="compose-foot">
+          <span id="char-count" class="muted small">0 / 12000</span>
+          <button id="identify" class="primary" disabled>Identify aspect <span>&rarr;</span></button>
+        </div>
+        <div class="examples-head">
+          <span class="muted small">Reference reviews</span>
+          <span class="muted small">click to load</span>
+        </div>
+        <div id="examples" class="examples"></div>
+        <div id="error" class="error hidden"></div>
+      </section>
+
+      <section id="result-panel" class="panel result hidden" aria-live="polite">
+        <div class="panel-head">
+          <h2>Aspect result</h2>
+          <span id="verdict-pill" class="verdict-pill">&mdash;</span>
+        </div>
+        <div class="verdict">
+          <div>
+            <span id="aspect-code" class="document-code">&mdash;</span>
+            <span id="verdict-label" class="verdict-label">&mdash;</span>
+          </div>
+          <div class="confidence">
+            <span class="muted small">confidence</span>
+            <strong id="confidence-value">&mdash;</strong>
+          </div>
+        </div>
+        <p id="verdict-copy" class="verdict-copy"></p>
+
+        <div class="bars">
+          <div class="bars-head"><span>Aspect ranking</span><span>probability</span></div>
+          <div id="probability-bars"></div>
+        </div>
+
+        <div class="detail-grid">
+          <div>
+            <h3>Word evidence</h3>
+            <div id="tokens" class="tokens"></div>
+          </div>
+          <div>
+            <h3>Length &amp; aspect-term signals</h3>
+            <dl id="diagnostics"></dl>
+            <div id="flags" class="flags"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Review / Lens</span>
+      <span>synthetic classification benchmark &middot; not a customer-satisfaction, safety or business decision system</span>
+    </footer>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
